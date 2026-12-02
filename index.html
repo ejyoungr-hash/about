@@ -147,6 +147,27 @@
       }
       .built-row .desc { color: var(--muted); font-size: 0.98rem; margin: 0; }
 
+      /* Full list */
+      .fulllist { display: grid; gap: 4px 36px; margin-top: 2px; }
+      @media (min-width: 640px) { .fulllist { grid-template-columns: 1fr 1fr; } }
+      .fulllist h3 {
+        font-family: "Newsreader", Georgia, serif; font-weight: 600;
+        font-size: 1.25rem; line-height: 1.3; margin: 16px 0 2px;
+      }
+
+      /* Spaces list */
+      .spaces-head {
+        font-family: "Newsreader", Georgia, serif; font-weight: 600;
+        font-size: 1.25rem; line-height: 1.3; margin: 26px 0 2px;
+      }
+      .space-list { display: grid; gap: 0; margin-top: 4px; }
+      @media (min-width: 640px) { .space-list { grid-template-columns: 1fr 1fr; column-gap: 36px; } }
+      .space-item { padding: 12px 0; border-bottom: 1px solid var(--line); }
+      .space-item .sname { font-weight: 700; color: var(--ink); font-size: 1.02rem; }
+      .space-item .sdesc { color: var(--muted); font-size: 0.95rem; margin: 2px 0 0; max-width: none; }
+      .space-item .sdesc + .sdesc { margin-top: 8px; }
+      @media (min-width: 640px) { .space-item.wide { grid-column: 1 / -1; } }
+
       .github-box {
         background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
         padding: 22px 24px; margin-top: 6px;
@@ -256,18 +277,6 @@
         </ol>
       </section>
 
-      <section aria-labelledby="tried-heading">
-        <div class="sec-head"><h2 id="tried-heading">Things we&rsquo;ve tried along the way</h2></div>
-        <p>Each site taught me something new, because each one needed Muse to do something different:</p>
-        <ul class="tried">
-          <li><span class="dot" aria-hidden="true">&bull;</span><span><b>A Moon site that knows what tonight looks like</b>: it works out the Moon&rsquo;s phase from the date, every time you open it.</span></li>
-          <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Devotionals that show the right day on their own</b>: a new reading each morning for men, women, families, and teenagers.</span></li>
-          <li><span class="dot" aria-hidden="true">&bull;</span><span><b>A worship music library</b>: search for songs, hear a preview, and build my own playlists. My Spotify liked songs even made the trip over.</span></li>
-          <li><span class="dot" aria-hidden="true">&bull;</span><span><b>A sports page for my teams</b>: the Lions, Tigers, Pistons, Red Sox, and UConn, all in one place.</span></li>
-          <li><span class="dot" aria-hidden="true">&bull;</span><span><b>A game, just because we could</b>: Moonlight Run, with levels, enemies, and a character wearing my Westchester hat.</span></li>
-        </ul>
-      </section>
-
       <section aria-labelledby="built-heading">
         <div class="sec-head"><h2 id="built-heading">What I&rsquo;ve built so far</h2></div>
         <div class="built">
@@ -294,6 +303,100 @@
           <div class="built-row">
             <div class="name">This page</div>
             <p class="desc">Even this About page was built the same way. I told Muse what I wanted it to say, and here it is.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="all-heading">
+        <div class="sec-head"><h2 id="all-heading">The whole list</h2></div>
+        <p>Put it all together and it&rsquo;s more than I expected. Here&rsquo;s everything in one place: the websites, and the smaller spaces and mini apps I use day to day, each with a line on what it does. Moonlight Run is up above with the rest, so it isn&rsquo;t listed twice.</p>
+        <div class="fulllist">
+          <div>
+            <h3>Websites</h3>
+            <ul class="tried">
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Luna, Earth&rsquo;s Moon</b></span></li>
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Daily Devotionals for Men</b></span></li>
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Daily Devotionals for Women</b></span></li>
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Family Devotional</b></span></li>
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Teenager Devotional</b></span></li>
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Worship Music</b></span></li>
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Sports Teams</b></span></li>
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>Fitness and Nutrition Tracker</b></span></li>
+              <li><span class="dot" aria-hidden="true">&bull;</span><span><b>TV Show Tracker</b></span></li>
+            </ul>
+          </div>
+        </div>
+        <h3 class="spaces-head">Spaces and mini apps</h3>
+        <div class="space-list">
+          <div class="space-item">
+            <div class="sname">Weather</div>
+            <p class="sdesc">The weather for the four places I keep an eye on, all on one page: Farmington, Connecticut; Stuart and Okeechobee, Florida; and Waterford, Michigan.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Calendar Events</div>
+            <p class="sdesc">A quick look at what&rsquo;s coming up on my calendar, without digging through the calendar itself.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Christmas List</div>
+            <p class="sdesc">Gift ideas grouped by person, with a photo option when I add one. I can check an idea off once it&rsquo;s received, or mark it &ldquo;not this time&rdquo; and bring it back later.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Pill Reminder</div>
+            <p class="sdesc">Keeps track of my pills, doses, and times, grouped by time of day with one-tap Taken, Skip, and Undo, a progress bar, and a count of how many pills are left so I know when to get more.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Laundry Reminder</div>
+            <p class="sdesc">Timers for laundry loads, so a finished wash doesn&rsquo;t sit forgotten in the machine.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Daily Habits</div>
+            <p class="sdesc">A daily habit tracker. It suggests habits to choose from, and each one stays on the suggestion list until I add it.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Food Tracker</div>
+            <p class="sdesc">Logs what I eat by photo, barcode, or by hand, estimates the calories and protein, carbs, and fat, and keeps the day&rsquo;s total against my target range with a 7-day history.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Beverage Tracker</div>
+            <p class="sdesc">Counts what I drink through the day: glasses of water against my daily goal, cups of coffee against my daily limit, plus tea and more, with a warning if I go over and a 7-day history.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Guitar Chords</div>
+            <p class="sdesc">A chord reference for guitar, so the chords I need are in one place when I sit down to play.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Song Chords</div>
+            <p class="sdesc">The chords for songs I play, kept together so I&rsquo;m not hunting for them each time.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Bible Reading Tracker</div>
+            <p class="sdesc">A one-year plan through the whole Bible, a few chapters a day. Tapping a day opens the full passage, with a choice of KJV, ESV, or NLT.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Bible Study</div>
+            <p class="sdesc">Real Bible maps in full-color atlas style, with the routes drawn on them: the Holy Land, the journey to the Promised Land, and Paul&rsquo;s journeys, plus a free library and dictionary.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Sermon Notes</div>
+            <p class="sdesc">One saved note per service at Legacy Church, with the date, passage, main points, and verses. I can dictate or transcribe live, and turn the notes into bullet-point summaries.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Meeting Notes</div>
+            <p class="sdesc">The same idea for work meetings: one note per meeting with the title, main points, and action items, dictation and live transcription, and summaries on tap.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">My TV Shows</div>
+            <p class="sdesc">Tracks the shows I&rsquo;m watching, episode by episode, with what&rsquo;s next to watch, summaries, and check-off as I go, plus lists of movies I want to watch and have watched.</p>
+          </div>
+          <div class="space-item wide">
+            <div class="sname">My Songs</div>
+            <p class="sdesc">My personal worship music library, built like the music app on my phone, with Songs, Artists, Albums, and Playlists tabs. It started with my Spotify Liked Songs, and I can search the library and build playlists.</p>
+            <p class="sdesc">Typing a new song brings up a Find &amp; add button. I can search YouTube inside the space and add a song from the video, or add from Spotify search, by hand, or by pasting a link. The YouTube search tries different wording for songs that are hard to find, and duplicates are merged instead of copied.</p>
+            <p class="sdesc">Full songs play through YouTube with the album cover on screen. Videos are matched ahead of time and checked against the title and artist, songs that are ready to play get play buttons, and the player has shuffle, repeat, and the usual controls. Covers come from music catalogs or the video picture, also checked for the right song. Settings shows what is ready and what still needs finding.</p>
+          </div>
+          <div class="space-item">
+            <div class="sname">Reaction Sounds</div>
+            <p class="sdesc">A soundboard of real recorded reaction sounds: a big drum-sting button, plus applause, air horn, sad trombone, laugh track, cheers, and more.</p>
           </div>
         </div>
       </section>
